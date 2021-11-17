@@ -1,0 +1,1 @@
+[Click here to view SRS](https://github.com/IftesamAmin/CSE-327-Project--Hospital-Managemnet-System/blob/main/SRS/SRS.pdf)
