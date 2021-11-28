@@ -5,7 +5,7 @@ Date & Time: 17 November,2021 at 9pm in Google Meet.
 ### Information Updates/ Reminders
 ====================================
 * The next 6-8 weeks, we are going to work on a project.
-* Everyone should be able to use git, GitHub wiki’s, Trello, Slack.
+* Everyone should be familiar with  git, GitHub wiki’s, Trello, Slack.
 
 ***
 ## **Decisions Needed**
