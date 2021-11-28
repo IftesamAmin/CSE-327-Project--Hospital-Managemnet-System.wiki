@@ -10,7 +10,7 @@
 * Python Programming Language selected for the project 
 * Django is  selected as a framework.
 
-## Actions 
+# Actions 
  * Research about at least two coding standards. 
  * Come up with at least one or two Documentation tool.
 
