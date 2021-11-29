@@ -12,7 +12,7 @@ doctor_name
 Constants mean the variables which stored values won’t be changed throughout the program. Constants name will be of all upper case with underscores separating words.
 
 ## Example:
-mple:EMERGENCY_CONTACT_NUMBER
+EMERGENCY_CONTACT_NUMBER
 
 MAX_SALARY
 
