@@ -43,4 +43,5 @@ We will use 4 spaces per indentation level.
 
 ## Example:
 If is_full==True:
+
 ….print(“The jar is full”.)
