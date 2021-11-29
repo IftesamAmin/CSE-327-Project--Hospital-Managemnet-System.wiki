@@ -33,6 +33,7 @@ Class name must be of PascalCase.
 
 ## Example:
 Class MyPrintingClass:
+
 ….print(“This class is for printing.)
 
 ## Exception Names:
