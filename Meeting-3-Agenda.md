@@ -1,5 +1,5 @@
 ## Meeting Agenda 3
-Date/Location: 20-November-2021 at 03:00 Pm in Google Meet.
+Date/Location: 20-December-2021 at 03:00 Pm in Google Meet.
 
 ## Information Updates/Reminders
 We will discuss the following agendas :
