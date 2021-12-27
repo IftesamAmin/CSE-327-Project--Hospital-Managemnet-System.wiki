@@ -8,7 +8,7 @@ End Time: 08:00 pm
 
 ## Decisions
 
-* Unit testing tool “PythonUnitTest” is selected for the project
+* Unit testing tool “Python Unittest” is selected for the project
 ## Actions
 ### Start coding for following features.
 
