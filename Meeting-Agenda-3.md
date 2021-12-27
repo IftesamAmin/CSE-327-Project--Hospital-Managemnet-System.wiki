@@ -8,6 +8,7 @@ We will discuss the following agendas :
 * Start coding for each members allocated features
 
 ## Decisions Needed
-
+* Decision about the Unit Testing Tool that the team will be using the project.
 
 ## General Items
+* Each member should start working on coding using the Django framework   for selected functions.
